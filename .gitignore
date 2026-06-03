@@ -1,0 +1,45 @@
+# Python
+backend/venv/
+backend/.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+backend/app/core/__pycache__/
+backend/app/models/__pycache__/
+backend/app/routes/__pycache__/
+backend/app/services/__pycache__/
+backend/app/ml/__pycache__/
+
+# Next.js / Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+.npm
+frontend/npm-debug.log*
+
+# Databases
+backend/wealthguard.db
+backend/wealthguard.db-journal
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Logs & Diagnostics
+*.log
+.system_generated/
+.gemini/
+brain/
+scratch/
+task.md
+walkthrough.md
+implementation_plan.md
+
+# Environments
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
